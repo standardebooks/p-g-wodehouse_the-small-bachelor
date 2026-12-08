@@ -31,18 +31,18 @@
 		<dc:title id="title">The Small Bachelor</dc:title>
 		<meta property="file-as" refines="#title">Small Bachelor, The</meta>
 		<dc:subject id="subject-1">New York (N.Y.)--Fiction</dc:subject>
-		<dc:subject id="subject-2">Humorous stories</dc:subject>
-		<dc:subject id="subject-3">Man-woman relationships--Fiction</dc:subject>
-		<dc:subject id="subject-4">Upper class--Fiction</dc:subject>
-		<dc:subject id="subject-5">Painters--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">sh2008108377</meta>
+		<dc:subject id="subject-2">Humorous stories</dc:subject>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">sh85062975</meta>
+		<dc:subject id="subject-3">Man-woman relationships--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-3">LCSH</meta>
 		<meta property="term" refines="#subject-3">sh2008107175</meta>
+		<dc:subject id="subject-4">Upper class--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-4">LCSH</meta>
 		<meta property="term" refines="#subject-4">sh2008113118</meta>
+		<dc:subject id="subject-5">Painters--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-5">LCSH</meta>
 		<meta property="term" refines="#subject-5">sh2008108758</meta>
 		<meta property="schema:genre">Comedy</meta>
